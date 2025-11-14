@@ -21,14 +21,6 @@ KipuBankV3 es la evolución DeFi de KipuBank: permite depositar ETH, USDC o cual
 
 ---
 
-## Archivos
-
-KipuBankV3/
-├─ src/
-│ └─ KipuBankV3.sol
-├─ README.md
-
-
 Al desplegar, debes pasar como constructor:
 
 - `router` — Uniswap V2 Router (Sepolia) — **pasa la dirección del router en Sepolia**.  
@@ -89,3 +81,4 @@ Al desplegar, debes pasar como constructor:
 - No uses claves privadas de admin en entornos inseguros; opera con multisig + timelock en producción.
 - Testea swaps con cantidades pequeñas en Sepolia antes de operar a gran escala.
 - Mantén `maxSlippageBP` conservador (ej. 100 = 1%).
+
